@@ -234,8 +234,8 @@ export const experience = [
 		role: 'Lead Teaching Assistant',
 		logo: 'northeastern',
 		org: 'Northeastern University · Boston, MA',
-		course: 'AAI 5004 · Applications of AI for Professionals',
-		text: 'AAI 5004, Applications of AI for Professionals. Review course material for technical accuracy, guide students through assignments, grade, and draft course announcements.',
+		course: 'AAI 5004 · Applications of AI for Professionals; ARTG 6460 · Human-Centered AI',
+		text: 'AAI 5004 (Applications of AI for Professionals) and ARTG 6460 (Human-Centered AI). Review course material for technical accuracy, guide students through assignments, grade, and draft course announcements.',
 		current: true,
 	},
 	{
