@@ -278,6 +278,7 @@ body.site {
 .nick { color: var(--ok); }
 .foot .hi { user-select: none; color: var(--muted); }
 .foot .hi b { color: var(--ok); font-weight: 500; }
+.foot .wrapped { flex-basis: 100%; margin: 2px 0 0; color: var(--muted); font-size: .74rem; }
 
 /* Light/dark screenshot pairs: light version in the light theme, dark otherwise */
 img.ss-dark { display: none !important; }
