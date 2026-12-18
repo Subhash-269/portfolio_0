@@ -2,6 +2,7 @@
 
 import Shot from './Shot';
 import ConnectorFigure from './ConnectorFigure';
+import Carousel from './Carousel';
 import { useState } from 'react';
 import { DOMAINS, projects, hackathons, type Domain } from './data';
 import { SkillChip } from './SkillIcon';
@@ -67,17 +68,16 @@ export default function ProjectsList() {
 						</div>
 					</div>
 					{p.shots || p.figure ? (
-						<div className="shots">
-							{(p.shots ?? []).map((s) => (
-								<a key={s.src} href={s.src} title={s.alt}>
-									<Shot src={s.src} light={s.light} alt={s.alt} sizes="(min-width: 860px) 45vw, 100vw" />
-								</a>
-							))}
-							{p.figure === 'connector' && (
-								<div className="fig-wrap">
-									<ConnectorFigure />
-								</div>
-							)}
+						<div>
+							<Carousel
+								label={`${p.name} screenshots`}
+								slides={[
+									...(p.shots ?? []).map((s) => (
+										<Shot key={s.src} src={s.src} light={s.light} alt={s.alt} sizes="(min-width: 860px) 45vw, 100vw" />
+									)),
+									...(p.figure === 'connector' ? [<ConnectorFigure key="fig" />] : []),
+								]}
+							/>
 							{p.shotsNote && <p className="shots-note">{p.shotsNote}</p>}
 						</div>
 					) : (

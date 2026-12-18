@@ -242,6 +242,23 @@ body.site {
 
 .shots-note { grid-column: 1 / -1; margin: 2px 0 0; font-size: .7rem; color: var(--faint); }
 
+/* Project carousel: native scroll-snap, so a swipe works without JS */
+.pj .car { position: relative; border: 1px solid var(--line); background: var(--panel); align-self: start; }
+.car-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -ms-overflow-style: none; }
+.car-track::-webkit-scrollbar { display: none; }
+.car-track:focus-visible { outline: 2px solid var(--link); outline-offset: -2px; }
+.car-slide { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; }
+.car-slide img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+.car-slide .fig { padding: 8px; }
+.car-bar { display: flex; align-items: center; justify-content: center; gap: 10px; border-top: 1px solid var(--line); }
+.car-arrow { width: 30px; height: 28px; display: grid; place-items: center; border: 0; background: none;
+	color: var(--muted); font-size: 1.1rem; line-height: 1; cursor: pointer; }
+.car-arrow:hover:not(:disabled) { color: var(--fg); }
+.car-arrow:disabled { opacity: .3; cursor: default; }
+.car-dots { display: flex; gap: 6px; justify-content: center; }
+.car-dots button { width: 7px; height: 7px; padding: 0; border-radius: 50%; border: 1px solid var(--line-strong); background: transparent; cursor: pointer; }
+.car-dots button[aria-current='true'] { background: var(--fg); border-color: var(--fg); }
+
 /* Inline figures (the connector): drawn with the site's own tokens, so both themes work */
 .pj .shots .fig-wrap { grid-column: 1 / -1; border: 1px solid var(--line); background: var(--panel); padding: 10px; }
 .fig { display: block; width: 100%; height: auto; }
