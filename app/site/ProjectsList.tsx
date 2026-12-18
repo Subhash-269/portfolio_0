@@ -1,6 +1,7 @@
 'use client';
 
 import Shot from './Shot';
+import ConnectorFigure from './ConnectorFigure';
 import { useState } from 'react';
 import { DOMAINS, projects, hackathons, type Domain } from './data';
 import { SkillChip } from './SkillIcon';
@@ -65,9 +66,14 @@ export default function ProjectsList() {
 							))}
 						</div>
 					</div>
-					{p.shots ? (
+					{p.shots || p.figure ? (
 						<div className="shots">
-							{p.shots.map((s) => (
+							{p.figure === 'connector' && (
+								<div className="fig-wrap">
+									<ConnectorFigure />
+								</div>
+							)}
+							{(p.shots ?? []).map((s) => (
 								<a key={s.src} href={s.src} title={s.alt}>
 									<Shot src={s.src} light={s.light} alt={s.alt} sizes="(min-width: 860px) 45vw, 100vw" />
 								</a>

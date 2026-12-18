@@ -54,6 +54,7 @@ export type Project = {
 	metric?: string;
 	links: { label: string; href: string }[];
 	shots?: { src: string; alt: string; light?: string }[];
+	figure?: 'connector';
 	shotsNote?: string;
 	solvers?: string[];
 	focus?: string[];
@@ -68,16 +69,20 @@ export const projects: Project[] = [
 		dir: 'agentic-binders/',
 		when: '2026',
 		status: 'in progress',
-		summary: "Agentic AI that generates document binders for a global pharmaceutical company, with traceability, evaluation and guardrails.",
+		summary: "Agentic AI that generates document binders for a global pharmaceutical company, and the connector that gives those agents GPUs to run on.",
 		detail: [
-			'Designing and building the agentic AI that generates the binders.',
-			'Designing the traceability framework for what the agents produce.',
-			'Designing the evaluation framework for generated binders.',
-			'Added guardrails to an agent that runs jobs on HPC GPU clusters: command allow-lists, input and prompt-injection checks, output checks, and GPU and job limits.',
+			'Built the connector that lets a Claude agent submit jobs to the university HPC cluster, AWS or RunPod and read the results back. An agent can plan the work on its own; without this it has no compute to run it on.',
+			'Ran unattended for several days: the agent planned, wrote code, submitted GPU jobs, read the results and chose what to do next, with every turn, tool call and retry recorded in order.',
+			'Guardrails on the agent that runs those jobs: command allow-lists, input and prompt-injection checks, output checks, and GPU and job limits.',
+			'Designing the traceability framework for what the agents produce, and the evaluation framework for the generated binders.',
 		],
-		stack: ['LLMs', 'Agentic AI'],
-		focus: ['Agentic generation', 'Traceability', 'Evaluation framework', 'Guardrails'],
+		stack: ['Claude', 'Agentic AI', 'AWS', 'HPC', 'RunPod'],
+		focus: ['GPU connector', 'Unattended runs', 'Traceability', 'Evaluation framework', 'Guardrails'],
+		metric: 'days unattended · any GPU provider',
 		links: [],
+		shots: [
+			{ src: '/projects/binders-talk.jpg', alt: 'Presenting the connector at the December capstone review' },
+		],
 	},
 	{
 		slug: 'insurasst',

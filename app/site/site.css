@@ -242,6 +242,29 @@ body.site {
 
 .shots-note { grid-column: 1 / -1; margin: 2px 0 0; font-size: .7rem; color: var(--faint); }
 
+/* Inline figures (the connector): drawn with the site's own tokens, so both themes work */
+.pj .shots .fig-wrap { grid-column: 1 / -1; border: 1px solid var(--line); background: var(--panel); padding: 10px; }
+.fig { display: block; width: 100%; height: auto; }
+.fig .bx { fill: var(--panel); stroke: var(--line); stroke-width: 1; }
+.fig .bx2 { fill: var(--bg); stroke: var(--line); stroke-width: 1; }
+.fig .pill { fill: var(--bg); stroke: var(--line); stroke-width: 1; }
+.fig .ln { stroke: var(--line); stroke-width: 1; }
+.fig .ar { stroke: var(--line-strong); stroke-width: 1.5; fill: none; }
+.fig .arh { fill: var(--line-strong); }
+.fig .num { fill: var(--fg); }
+.fig .tick { fill: var(--fg); }
+.fig .tick-b { fill: var(--link); }
+.fig .cn { fill: var(--ok); }
+.fig text { font-family: var(--mono); }
+.fig .t { fill: var(--fg); font-size: 15px; }
+.fig .ts { fill: var(--muted); font-size: 13px; }
+.fig .tb { fill: var(--fg); font-size: 17px; font-weight: 600; }
+.fig .tm { fill: var(--muted); font-size: 13px; }
+.fig .tl { fill: var(--muted); font-size: 12px; }
+.fig .tf { fill: var(--faint); font-size: 12px; letter-spacing: .14em; }
+.fig .numT { fill: var(--bg); font-size: 13px; }
+.fig .cnT { fill: var(--bg); font-size: 13px; letter-spacing: .2em; }
+
 /* GitHub dashboard */
 :root { --g0: #E7EAE5; --g1: #A7D7B4; --g2: #5FB97A; --g3: #2E8B4E; --g4: #17633A; }
 @media (prefers-color-scheme: dark) { :root:not([data-site-theme='light']) { --g0: #1B2125; --g1: #0E4429; --g2: #006D32; --g3: #26A641; --g4: #39D353; } }
