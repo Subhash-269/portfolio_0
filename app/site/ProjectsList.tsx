@@ -68,16 +68,16 @@ export default function ProjectsList() {
 					</div>
 					{p.shots || p.figure ? (
 						<div className="shots">
-							{p.figure === 'connector' && (
-								<div className="fig-wrap">
-									<ConnectorFigure />
-								</div>
-							)}
 							{(p.shots ?? []).map((s) => (
 								<a key={s.src} href={s.src} title={s.alt}>
 									<Shot src={s.src} light={s.light} alt={s.alt} sizes="(min-width: 860px) 45vw, 100vw" />
 								</a>
 							))}
+							{p.figure === 'connector' && (
+								<div className="fig-wrap">
+									<ConnectorFigure />
+								</div>
+							)}
 							{p.shotsNote && <p className="shots-note">{p.shotsNote}</p>}
 						</div>
 					) : (

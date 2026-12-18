@@ -249,21 +249,21 @@ body.site {
 .fig .bx2 { fill: var(--bg); stroke: var(--line); stroke-width: 1; }
 .fig .pill { fill: var(--bg); stroke: var(--line); stroke-width: 1; }
 .fig .ln { stroke: var(--line); stroke-width: 1; }
-.fig .ar { stroke: var(--line-strong); stroke-width: 1.5; fill: none; }
+.fig .ar { stroke: var(--line-strong); stroke-width: 2; fill: none; }
 .fig .arh { fill: var(--line-strong); }
 .fig .num { fill: var(--fg); }
 .fig .tick { fill: var(--fg); }
 .fig .tick-b { fill: var(--link); }
 .fig .cn { fill: var(--ok); }
 .fig text { font-family: var(--mono); }
-.fig .t { fill: var(--fg); font-size: 15px; }
+.fig .t { fill: var(--fg); font-size: 23px; }
 .fig .ts { fill: var(--muted); font-size: 13px; }
-.fig .tb { fill: var(--fg); font-size: 17px; font-weight: 600; }
-.fig .tm { fill: var(--muted); font-size: 13px; }
-.fig .tl { fill: var(--muted); font-size: 12px; }
+.fig .tb { fill: var(--fg); font-size: 27px; font-weight: 600; }
+.fig .tm { fill: var(--muted); font-size: 22px; }
+.fig .tl { fill: var(--muted); font-size: 20px; }
 .fig .tf { fill: var(--faint); font-size: 12px; letter-spacing: .14em; }
 .fig .numT { fill: var(--bg); font-size: 13px; }
-.fig .cnT { fill: var(--bg); font-size: 13px; letter-spacing: .2em; }
+.fig .cnT { fill: var(--bg); font-size: 24px; letter-spacing: .22em; }
 
 /* GitHub dashboard */
 :root { --g0: #E7EAE5; --g1: #A7D7B4; --g2: #5FB97A; --g3: #2E8B4E; --g4: #17633A; }

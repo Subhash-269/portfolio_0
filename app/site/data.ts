@@ -80,6 +80,7 @@ export const projects: Project[] = [
 		focus: ['GPU connector', 'Unattended runs', 'Traceability', 'Evaluation framework', 'Guardrails'],
 		metric: 'days unattended · any GPU provider',
 		links: [],
+		figure: 'connector',
 		shots: [
 			{ src: '/projects/binders-talk.jpg', alt: 'Presenting the connector at the December capstone review' },
 		],
